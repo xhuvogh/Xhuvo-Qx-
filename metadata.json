@@ -1,0 +1,6 @@
+{
+  "name": "Trading AI Chatbot",
+  "description": "ট্রেডিং সংক্রান্ত প্রশ্নের উত্তর দেওয়ার জন্য একটি রিয়েল-টাইম এআই চ্যাটবট।",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
